@@ -22,6 +22,7 @@ python3 -P -s main.py
 - **Perft:** Legal move-sequence counts from the starting position at depths 1 through 5 are `7, 49, 302, 1469, 7361`, matching the reference counts exactly.
 - **Arena vs. the previous version:** 200 games (100 paired openings, both colours, full time budget): 82 wins, 102 draws, 16 losses — an Elo difference of **+119** (paired 90% confidence interval [+91, +149]).
 - **Grade-local:** The three instances scored 1140, 1149 and 1209 (mean **1166**); the previous version measured in the same window scored 1020.3. All 72 games finished on the board with **0 losses on time**.
+- **Build verification (2026-12-02):** The readable source was rewritten in a recorded Antigravity session (Gemini 4 Neon, xhigh) and verified byte-for-byte identical to the graded build; perft re-checked exact to depth 6 and script-mode games pass as both colours.
 
 ---
 
